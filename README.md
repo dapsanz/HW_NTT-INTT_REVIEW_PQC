@@ -1,4 +1,4 @@
-# FPGA Optimizations for Kyber & Dilithium (NTT/INTT)
+# FPGA Optimizations for Kyber (NTT/INTT)
 
 This project aims to review and evaluate different hardware optimizations found in multiple open-source implementations of the Number Theoretic Transform (NTT) and Inverse NTT (INTT) for Kyber (ML-KEM) and Dilithium (ML-DSA). The project contains a snapshot of the resulting work of the paper also included in this repository. The code available in this repository contains all implmented optimizations stacked up, with previous stages of the code commented out for reference. It is also heavily commented to accurately attribute each section to different optimizations from the paper. 
 
