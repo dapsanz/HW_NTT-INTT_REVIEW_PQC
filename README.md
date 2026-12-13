@@ -30,3 +30,6 @@ This project tests, analyzes, and integrates architectural optimizations from th
 * [5] A. Dolmeta, M. Martina, and G. Masera, "ATHOS: A Hybrid Accelerator for PQC CRYSTALS-Algorithms Exploiting New CV-X-IF Interface," IEEE Access, vol. 12, pp. 182340-182352, Dec. 2024.
   https://github.com/edge-group-polito/ATHOS
 
+## AI Acknowledgment 
+The author of this project acknowledges the use of AI (Gemini Neon) for help debugging the Verilog code, as well as commenting the code, to accurately attribute each section of code to different optimizations from the paper. 
+
